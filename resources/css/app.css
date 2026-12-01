@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+.dashboard {
+    min-height: 100vh;
+    background-image: url('/public/wiliantosta-cactus-2191647_1920.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.index {
+    min-height: 100vh;
+    background-image: url('/public/pexels-coffee-1869820_1920.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.banner {
+    min-height: 5rem;
+    background-image: url('/public/chrisfiedler-paper-1074131_1920.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
