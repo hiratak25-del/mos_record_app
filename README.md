@@ -21,14 +21,14 @@ MOS（Microsoft Office Specialist）の資格取得に向けた学習を記録�
 
 | 技術 | 内容 |
 |---|---|
-| PHP | 8.5 |
-| Laravel | 13 |
-| MySQL | 8.4 |
+| PHP | 8.5.12 |
+| Laravel | 13.33.0 |
+| MySQL | 8.4.11 |
 | Laravel Sail | Docker開発環境 |
 | HTML / CSS | 画面構築 |
 | JavaScript | フロントエンド処理 |
-| Tailwind CSS | CSSフレームワーク |
-| Vite | フロントエンドの開発環境 |
+| Tailwind CSS | 4.3.3 |
+| Vite | 8.3.0 |
 
 ### Docker構成
 
